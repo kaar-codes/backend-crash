@@ -1,2 +1,4 @@
+Hello World!.
+
 Simply Nice!...
 Another change made in File - 1, this is a simple document.
