@@ -1,1 +1,2 @@
 This is File 2 get updated on Master Branch.
+Lorem Ipsum
