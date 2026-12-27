@@ -1,6 +1,3 @@
-Welcome to REBASE Files
+edit action made
 
-Hello World!.
-
-Simply Nice!...
 Another change made in File - 1, this is a simple document.
