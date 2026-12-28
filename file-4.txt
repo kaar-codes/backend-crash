@@ -1,4 +1,1 @@
-
-Something else added here for the future implementations.
-
 This is a Sample for Cherry Pick command.
