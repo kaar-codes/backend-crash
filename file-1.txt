@@ -1,3 +1,5 @@
+Line being added on a file.
+
 edit action made
 
 Another change made in File - 1, this is a simple document.
