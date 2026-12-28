@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 Line being added on a file.
 
 edit action made
 
+=======
+Welcome to REBASE Files
+
+Hello World!.
+
+Simply Nice!...
+>>>>>>> 2ccb6b4 (File 2 text got added in Ln 2)
 Another change made in File - 1, this is a simple document.

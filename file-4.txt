@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
 Something else added here for the future implementations.
 
+=======
+>>>>>>> 2ccb6b4 (File 2 text got added in Ln 2)
 This is a Sample for Cherry Pick command.
